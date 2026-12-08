@@ -30,7 +30,7 @@ from psychopy import core, event, visual  # type: ignore
 
 
 # --------------------------- EEG (Parallel Port) --------------------------------
-EEG_ENABLED = True
+EEG_ENABLED = False
 EEG_PORT_ADDRESS = '0x3FB8'
 EEG_DEFAULT_PULSE_MS = 50
 
